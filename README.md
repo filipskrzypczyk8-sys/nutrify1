@@ -9,7 +9,7 @@ npm install
 npm run dev
 ```
 
-Open the displayed local address. Camera access requires HTTPS or localhost. On iPhone, open the deployed HTTPS site in Safari, use **Share → Add to Home Screen**, then launch the installed app. Safari controls the exact zoom and status bar behavior; viewport restrictions cannot override all iOS accessibility settings.
+Open the displayed local address. Camera access requires HTTPS or localhost. On iPhone, open the deployed HTTPS site in Safari, use **Share → Add to Home Screen**, then launch the installed app. Safari controls the exact zoom and status bar behavior; viewport restrictions cannot override all iOS accessibility settings,
 
 ## Current functionality
 
